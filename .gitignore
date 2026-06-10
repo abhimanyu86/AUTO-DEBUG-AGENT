@@ -1,0 +1,15 @@
+# Secrets
+.env
+*.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data / generated
+autodebug.sqlite
+*.sqlite
+faiss_index/
